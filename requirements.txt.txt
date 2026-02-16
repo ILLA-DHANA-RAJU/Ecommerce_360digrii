@@ -1,0 +1,12 @@
+django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+flask
+numpy
+pandas
+mysqlclient
+pillow
+beautifulsoup4
+Razorpay
+xhtml2pdf
